@@ -1,16 +1,115 @@
-# React + Vite
+# 🏡 Property Listings App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive real estate listings app built with **React** and **Vite**, showcasing property cards with images, titles, and descriptions.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Getting Started
 
-## React Compiler
+### Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Node.js](https://nodejs.org/) v18+
+- npm
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+Opens the app at `http://localhost:5173` with hot module replacement.
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+---
+
+## 🗂️ Project Structure
+
+```
+research/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── card.jsx       # Property card component
+│   │   └── head.jsx       # Page header component
+│   ├── App.jsx            # Root component with property data
+│   └── main.jsx
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 🧩 Components
+
+### `<Head />`
+Renders the page header/navigation.
+
+### `<Card />`
+Displays a single property listing. Accepts the following props:
+
+| Prop  | Type     | Description                  |
+|-------|----------|------------------------------|
+| `id`  | `number` | Unique property identifier   |
+| `src` | `string` | Image URL                    |
+| `name`| `string` | Property title               |
+| `det` | `string` | Property description         |
+
+---
+
+## 🏘️ Property Data
+
+The app currently renders **12 property listings** defined in `App.jsx`, including:
+
+- Luxury Beach Villa
+- Elevated Privacy Bungalow
+- Coastal Cul-de-Sac Home
+- Modern Glass Villa
+- Hillside Retreat
+- Downtown Penthouse
+- Riverside Cottage
+- Desert Hacienda
+- Garden Townhouse
+- Lakefront Estate
+- Suburban Family Home
+- Colonial Heritage Home
+
+Images are sourced from [Unsplash](https://unsplash.com/).
+
+---
+
+## 🛠️ Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| [React 19](https://react.dev/) | UI framework |
+| [Vite 8](https://vitejs.dev/) | Build tool & dev server |
+| [ESLint](https://eslint.org/) | Code linting |
+
+---
+
+## 📄 License
+
+Private project — not for distribution.
