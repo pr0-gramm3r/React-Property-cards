@@ -10,7 +10,7 @@ const Card = (props) => {
           {props.det}
         </div>
         <div className="bottom">
-          <button><i className="fas fa-eye"></i> {props.btn}</button>
+          <button><i className="fas fa-eye"></i> View Property</button>
         </div>
       </div>
     )
