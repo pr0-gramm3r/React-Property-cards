@@ -77,10 +77,15 @@ const App = () => {
   }
 ];
 
+  const pageScrolling = ()=>{
+    console.log("Niche ni jane kaaaaaaaa........");
+    
+  }
+
   return (
     <>
       <Head/>
-      <div className='parent'>   
+      <div className='parent' onWheel={pageScrolling}>   
         {properties.map((e, idx)=>(  
           <div key={idx}>
             <Card 
